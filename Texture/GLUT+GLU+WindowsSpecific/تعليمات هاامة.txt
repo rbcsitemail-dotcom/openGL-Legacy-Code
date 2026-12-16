@@ -1,0 +1,8 @@
+
+
+Project --> property --> c/c++ --> preprocessor --> preprocessor definitions --> _CRT_SECURE_NO_WARNINGS
+Project --> property --> c/c++ --> preprocessor --> preprocessor definitions -->  _CRT_NONSTDC_NO_DEPRECATE
+linker --> input add --> legacy_stdio_definitions.lib
+
+
+
